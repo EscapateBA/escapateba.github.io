@@ -1,0 +1,31 @@
+name: Actualizar referencias de combustible
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/actualizar-combustible.yml'
+      - 'scripts/update_fuel.py'
+permissions:
+  contents: write
+concurrency:
+  group: fuel-reference-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar precios públicos
+        run: python3 scripts/update_fuel.py
+      - name: Guardar referencias si cambiaron
+        run: |
+          if git diff --quiet -- fuel.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fuel.json
+          git commit -m "Actualizar referencias de combustible"
+          git pull --rebase origin main
+          git push origin HEAD:main
