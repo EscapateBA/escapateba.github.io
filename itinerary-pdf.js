@@ -107,7 +107,7 @@ function build(p){
   }
   const feat=v=>v==='yes'?'Sí':v==='no'?'No':'Sin datos';
   ensure(240);heading('Lugares elegidos');
-  place('Dónde comer',p.food,p.food?'Menú libre: '+feat(p.food.menu)+' · Bebida incluida: '+feat(p.food.drink)+' · Descuento infantil: '+feat(p.food.discount):'');
+  place('Dónde comer',p.food,p.food?'Menú libre: '+feat(p.food.menu)+' · Bebida incluida: '+feat(p.food.drink)+' · Bebida libre: '+feat(p.food.drinkFree)+' · Descuento infantil: '+feat(p.food.discount):'');
   if(p.nights)place('Dónde dormir',p.stay,p.stay?'Pileta: '+feat(p.stay.pool)+' · Capacidad: '+(p.stay.capacity||'a consultar'):'');
   ensure(100);heading('Ruta y verificaciones');
   body(p.origin+' - '+p.destination+' - '+p.origin,12,C.ink);y+=6;
