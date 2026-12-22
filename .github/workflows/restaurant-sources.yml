@@ -11,10 +11,10 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Consultar fuentes públicas permitidas
+      - name: Consultar páginas y detectar señales textuales
         run: python3 scripts/check_restaurant_sources.py
       - name: Publicar estado de control
         run: |
