@@ -111,7 +111,7 @@ function build(p){
   if(p.nights)place('Dónde dormir',p.stay,p.stay?'Pileta: '+feat(p.stay.pool)+' · Capacidad: '+(p.stay.capacity||'a consultar'):'');
   ensure(100);heading('Ruta y verificaciones');
   body(p.origin+' - '+p.destination+' - '+p.origin,12,C.ink);y+=6;
-  body(p.km+' km ida y vuelta · '+p.cons+' L/100 km · nafta '+cash(p.fuel)+' / litro',11,C.ink);body(p.routeStatus||'Distancia y peajes a verificar.');y+=10;
+  body(p.km+' km ida y vuelta · '+p.cons+' L/100 km · '+(p.fuelName||'combustible')+' '+cash(p.fuel)+' / litro',11,C.ink);body(p.routeStatus||'Distancia y peajes a verificar.');if(p.fuelStatus)body(p.fuelStatus);y+=10;
   ensure(100);sub('Antes de reservar');
   body('Confirmá los precios, qué incluye el menú, tarifa de menores, capacidad, horarios, estadía mínima, peajes y disponibilidad directamente con los establecimientos. Escapate BA no gestiona reservas ni pagos.');
   y+=8;body('Datos públicos y aportes de usuarios. © OpenStreetMap contributors, cuando corresponda. Documento generado el '+p.generated+'.',9.5);
