@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "province": "Buenos Aires",
+  "source": "Argly / Combustibles.AR",
+  "prices": {
+    "super": {
+      "price": 2226.62,
+      "checkedAt": "2026-12-22T12:58:00Z"
+    },
+    "premium": {
+      "price": 2501.56,
+      "checkedAt": "2026-12-22T12:58:00Z"
+    }
+  }
+}
