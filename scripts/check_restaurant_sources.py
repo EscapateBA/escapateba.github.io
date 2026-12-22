@@ -59,6 +59,72 @@ RULES = {
 URLS = list(dict.fromkeys(URLS + list(RULES)))
 PATH = Path("restaurant-source-checks.json")
 
+# One read-only OpenStreetMap query per weekly run. Only explicit tags, no
+# scraping of the linked websites; links are provided for people to check.
+OVERPASS = "https://overpass-api.de/api/interpreter"
+OSM_QUERY = """[out:json][timeout:55];
+area["ISO3166-2"="AR-B"]["boundary"="administrative"]->.ba;
+(
+ nwr["amenity"="restaurant"]["name"]["website"](area.ba);
+ nwr["amenity"="restaurant"]["name"]["contact:website"](area.ba);
+ nwr["amenity"="restaurant"]["name"]["website:menu"](area.ba);
+ nwr["amenity"="restaurant"]["name"]["payment:credit_cards"](area.ba);
+ nwr["amenity"="restaurant"]["name"]["payment:debit_cards"](area.ba);
+);
+out tags;"""
+
+def clean_link(value):
+    # No fetching of community-supplied URLs. Display only valid http(s) links.
+    if not isinstance(value, str) or len(value) > 1200 or any(c.isspace() for c in value):
+        return ""
+    try:
+        parsed = urllib.parse.urlsplit(value)
+        if parsed.scheme in ("http", "https") and parsed.hostname and not parsed.username and not parsed.password:
+            return value
+    except ValueError:
+        pass
+    return ""
+
+def parse_osm(payload, date):
+    if payload.get("remark") or not isinstance(payload.get("elements"), list):
+        raise ValueError("incomplete Overpass result")
+    result = {}
+    for row in payload["elements"]:
+        tag = row.get("tags") or {}
+        ident = row.get("id")
+        kind = row.get("type")
+        if kind not in ("node", "way") or not isinstance(ident, int) or not tag.get("name"):
+            continue
+        website = clean_link(tag.get("website")) or clean_link(tag.get("contact:website"))
+        menu = clean_link(tag.get("website:menu"))
+        credit, debit = tag.get("payment:credit_cards"), tag.get("payment:debit_cards")
+        card = "yes" if "yes" in (credit, debit) else "no" if credit == debit == "no" else None
+        if not website and not menu and card is None:
+            continue
+        result[kind[0]+str(ident)] = {
+            "name": str(tag["name"])[:160],
+            "website": website, "menu": menu, "card": card,
+            "checkedAt": date,
+        }
+    return result
+
+def refresh_osm(previous):
+    try:
+        req = urllib.request.Request(OVERPASS, data=urllib.parse.urlencode({"data": OSM_QUERY}).encode(),
+                                     headers={"User-Agent": AGENT})
+        with urllib.request.urlopen(req, timeout=85) as response:
+            data = response.read(8_000_001)
+        if len(data)>8_000_000:
+            raise ValueError("OSM response too large")
+        result = parse_osm(json.loads(data), datetime.date.today().isoformat())
+        if not result:
+            raise ValueError("No eligible OSM records")
+        print("OSM metadata:", len(result))
+        return result
+    except Exception as ex:
+        print("OSM metadata retained:", type(ex).__name__, str(ex)[:150])
+        return previous
+
 def signals_for(url, body):
     if url not in RULES:
         return []
@@ -129,6 +195,7 @@ def check(url, old):
 if __name__ == "__main__":
     previous = json.loads(PATH.read_text()) if PATH.exists() else {"sources": {}}
     result = {url: check(url, previous.get("sources", {}).get(url, {})) for url in URLS}
-    PATH.write_text(json.dumps({"version": 1, "sources": result}, indent=2) + "\n")
+    osm = refresh_osm(previous.get("osmPlaces", {}))
+    PATH.write_text(json.dumps({"version": 1, "sources": result, "osmPlaces": osm}, indent=2) + "\n")
     for url, state in result.items():
         print(state["status"], url)
