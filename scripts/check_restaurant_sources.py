@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check public restaurant pages for text changes, never infer menu features."""
+"""Check a curated set of public pages for changes and bounded textual signals."""
 import datetime, hashlib, json, re, urllib.request, urllib.error, urllib.parse, urllib.robotparser
 from html.parser import HTMLParser
 from pathlib import Path
@@ -12,7 +12,63 @@ URLS = [
     "https://lacaballeriadekeen.com.ar/",
     "https://www.estanciaelombu.com/es/dias-de-campo/",
 ]
+
+# Only known first-party pages. Rules are intentionally page-specific; no generic
+# scraping of reviews, search results, social media, or personal information.
+RULES = {
+    "https://lamejorparrillaentomasjofre.com.ar/": ("fronteras", [
+        ("menu", "yes", r"\bmenú libre tradicional\b"),
+        ("drinkFree", "yes", r"\bbebida libre\b"),
+        ("parking", "yes", r"\bestacionamiento gratis\b"),
+    ]),
+    "https://santavictoriadejofre.com/": ("santa", [
+        ("menu", "yes", r"\bmenú (?:fijo )?libre\b"),
+    ]),
+    "https://www.lalechuzanavarro.com/web2/index.php": ("lechuza", [
+        ("drink", "yes", r"\bprecios con bebidas incluidas\b"),
+        ("drinkFree", "yes", r"\bbebidas libres durante el almuerzo\b"),
+    ]),
+    "https://lacaballeriadekeen.com.ar/": ("caballeria", [
+        ("parking", "yes", r"\bestacionamiento propio\b"),
+        ("dessert", "yes", r"\b1 postre a elección\b"),
+    ]),
+    "https://www.estanciaelombu.com/es/dias-de-campo/": ("ombu", [
+        ("kidsPlay", "yes", r"\bjugar en la plaza\b"),
+    ]),
+    "https://experienciakeen.com.ar/": ("experienciakeen", [
+        ("menu", "yes", r"\bplatos principales a repetición libre\b"),
+        ("drink", "no", r"\bservicio de bebidas se adicionará por separado\b"),
+        ("dessert", "yes", r"\bpostre 1 por persona\b"),
+    ]),
+    "https://lasfloresvillaruiz.nicepage.io/": ("flores", [
+        ("menu", "yes", r"\bsistema de parrilla libre\b"),
+        ("drink", "no", r"\bbebida no incluida\b"),
+        ("kidsPlay", "yes", r"\bjuegos para los mas chicos\b"),
+    ]),
+    "https://lafernanda.com.ar/": ("fernanda", [
+        ("drink", "no", r"\bcostos.{0,100}no incluye bebidas\b"),
+        ("card", "no", r"\bno aceptamos tarjetas\b"),
+    ]),
+    "https://www.lodemartin.com.ar/": ("martin", [
+        ("menu", "yes", r"\btodo lo que desees comer, las veces que quieras\b"),
+    ]),
+    "https://estancialaalameda.com/": ("alameda", [
+        ("parking", "yes", r"\bamplio estacionamiento disponible\b"),
+    ]),
+}
+URLS = list(dict.fromkeys(URLS + list(RULES)))
 PATH = Path("restaurant-source-checks.json")
+
+def signals_for(url, body):
+    if url not in RULES:
+        return []
+    place, rules = RULES[url]
+    return [
+        {"id": place, "field": field, "value": value}
+        for field, value, pattern in rules
+        if re.search(pattern, body, re.IGNORECASE)
+    ]
+
 
 class VisibleText(HTMLParser):
     def __init__(self):
@@ -52,7 +108,7 @@ def allowed(url):
 
 def check(url, old):
     now = datetime.date.today().isoformat()
-    item = dict(old, checkedAt=now)
+    item = dict(old, checkedAt=now, signals=[])
     try:
         if not allowed(url):
             return dict(item, status="skipped")
@@ -65,7 +121,7 @@ def check(url, old):
         baseline = old.get("baseline") or digest
         return dict(item, baseline=baseline, lastHash=digest,
                     status="changed" if digest != baseline else "unchanged",
-                    lastSuccess=now)
+                    lastSuccess=now, signals=signals_for(url, body))
     except Exception as ex:
         print(url, type(ex).__name__, str(ex)[:150])
         return dict(item, status="unavailable")
