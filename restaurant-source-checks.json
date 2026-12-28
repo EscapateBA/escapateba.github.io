@@ -1,1 +1,2363 @@
-{"version":1,"sources":{}}
+{
+  "version": 1,
+  "sources": {
+    "https://lamejorparrillaentomasjofre.com.ar/": {
+      "checkedAt": "2026-12-28",
+      "signals": [
+        {
+          "id": "fronteras",
+          "field": "menu",
+          "value": "yes"
+        },
+        {
+          "id": "fronteras",
+          "field": "drinkFree",
+          "value": "yes"
+        },
+        {
+          "id": "fronteras",
+          "field": "parking",
+          "value": "yes"
+        }
+      ],
+      "baseline": "ce2b10863d7c7aa8fa30336d9485cf30e7105d03764b51c57583c4e0ae9bc4db",
+      "lastHash": "ce2b10863d7c7aa8fa30336d9485cf30e7105d03764b51c57583c4e0ae9bc4db",
+      "status": "unchanged",
+      "lastSuccess": "2026-12-28"
+    },
+    "https://santavictoriadejofre.com/": {
+      "checkedAt": "2026-12-28",
+      "signals": [],
+      "status": "unavailable"
+    },
+    "https://www.lalechuzanavarro.com/web2/index.php": {
+      "checkedAt": "2026-12-28",
+      "signals": [
+        {
+          "id": "lechuza",
+          "field": "drink",
+          "value": "yes"
+        },
+        {
+          "id": "lechuza",
+          "field": "drinkFree",
+          "value": "yes"
+        }
+      ],
+      "baseline": "8480bb9bd2902358e1e66725cb5e02eae6b323e411f4bca3bb3a3ed908e92eff",
+      "lastHash": "8480bb9bd2902358e1e66725cb5e02eae6b323e411f4bca3bb3a3ed908e92eff",
+      "status": "unchanged",
+      "lastSuccess": "2026-12-28"
+    },
+    "https://lacaballeriadekeen.com.ar/": {
+      "checkedAt": "2026-12-28",
+      "signals": [
+        {
+          "id": "caballeria",
+          "field": "parking",
+          "value": "yes"
+        },
+        {
+          "id": "caballeria",
+          "field": "dessert",
+          "value": "yes"
+        }
+      ],
+      "baseline": "3f2a2bc8551d346d001259cfcb8bb4057889699e5732ad64cf475c669bdf29c0",
+      "lastHash": "3f2a2bc8551d346d001259cfcb8bb4057889699e5732ad64cf475c669bdf29c0",
+      "status": "unchanged",
+      "lastSuccess": "2026-12-28"
+    },
+    "https://www.estanciaelombu.com/es/dias-de-campo/": {
+      "checkedAt": "2026-12-28",
+      "signals": [
+        {
+          "id": "ombu",
+          "field": "kidsPlay",
+          "value": "yes"
+        }
+      ],
+      "baseline": "4d6b885d7fd73e50eaf67b52a15715597791c49b9bef5d3a89be6fb5f13a7cd6",
+      "lastHash": "4d6b885d7fd73e50eaf67b52a15715597791c49b9bef5d3a89be6fb5f13a7cd6",
+      "status": "unchanged",
+      "lastSuccess": "2026-12-28"
+    },
+    "https://experienciakeen.com.ar/": {
+      "checkedAt": "2026-12-28",
+      "signals": [
+        {
+          "id": "experienciakeen",
+          "field": "menu",
+          "value": "yes"
+        },
+        {
+          "id": "experienciakeen",
+          "field": "drink",
+          "value": "no"
+        },
+        {
+          "id": "experienciakeen",
+          "field": "dessert",
+          "value": "yes"
+        }
+      ],
+      "baseline": "94b2538356678f4f64ac88bbb3f38993b7eb911a3066c6039432c6fe4ff6a18c",
+      "lastHash": "94b2538356678f4f64ac88bbb3f38993b7eb911a3066c6039432c6fe4ff6a18c",
+      "status": "unchanged",
+      "lastSuccess": "2026-12-28"
+    },
+    "https://lasfloresvillaruiz.nicepage.io/": {
+      "checkedAt": "2026-12-28",
+      "signals": [
+        {
+          "id": "flores",
+          "field": "menu",
+          "value": "yes"
+        },
+        {
+          "id": "flores",
+          "field": "drink",
+          "value": "no"
+        },
+        {
+          "id": "flores",
+          "field": "kidsPlay",
+          "value": "yes"
+        }
+      ],
+      "baseline": "70c19fafa5e5b370591f2fc99ca8eca10d8ccfc4eff30be771830bc3a73399d5",
+      "lastHash": "70c19fafa5e5b370591f2fc99ca8eca10d8ccfc4eff30be771830bc3a73399d5",
+      "status": "unchanged",
+      "lastSuccess": "2026-12-28"
+    },
+    "https://lafernanda.com.ar/": {
+      "checkedAt": "2026-12-28",
+      "signals": [
+        {
+          "id": "fernanda",
+          "field": "drink",
+          "value": "no"
+        },
+        {
+          "id": "fernanda",
+          "field": "card",
+          "value": "no"
+        }
+      ],
+      "baseline": "4502fd4de5954d45f341ad3ee9fa93566ae949eed9d3ef603728a409333094b2",
+      "lastHash": "4502fd4de5954d45f341ad3ee9fa93566ae949eed9d3ef603728a409333094b2",
+      "status": "unchanged",
+      "lastSuccess": "2026-12-28"
+    },
+    "https://www.lodemartin.com.ar/": {
+      "checkedAt": "2026-12-28",
+      "signals": [],
+      "status": "unavailable"
+    },
+    "https://estancialaalameda.com/": {
+      "checkedAt": "2026-12-28",
+      "signals": [],
+      "status": "unavailable"
+    }
+  },
+  "osmPlaces": {
+    "n288366500": {
+      "name": "El Palacio del Bife",
+      "website": "http://www.elpalaciodelbife.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n661076865": {
+      "name": "Planet Taco",
+      "website": "http://www.planettaco.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n681781907": {
+      "name": "El Motivo Tangueria",
+      "website": "http://elmotivotangueria.blogspot.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n719155611": {
+      "name": "El Ceibo",
+      "website": "http://www.villajuliaresort.com.ar/resto.html",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n1537766275": {
+      "name": "El Estribo",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n1538224565": {
+      "name": "La Pulper\u00eda",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n1571824649": {
+      "name": "Almac\u00e9n de Pizzas",
+      "website": "https://www.almacendepizzas.com",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n1680222806": {
+      "name": "Felino",
+      "website": "https://www.rfelino.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n1680233240": {
+      "name": "Joe\u00b4s Grill San Isidro",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n1867429228": {
+      "name": "La Trattoria",
+      "website": "http://www.latrattoriaweb.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n1965923943": {
+      "name": "Forest Dan",
+      "website": "http://www.forestdan.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n1996273764": {
+      "name": "Las cortaderas",
+      "website": "http://www.cortaderas.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2009442807": {
+      "name": "El Refugio del Lupo",
+      "website": "https://www.instagram.com/elrefugiodellupo/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2136228012": {
+      "name": "Arenales Resto & Cafe",
+      "website": "http://honorioresto.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2137887648": {
+      "name": "Pompeii",
+      "website": "https://www.pompeiisanfernando.com/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2137887649": {
+      "name": "La Barber\u00eda",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2144894113": {
+      "name": "Blossom San Fernando",
+      "website": "http://blossom.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2169667823": {
+      "name": "El Portugu\u00e9s",
+      "website": "https://elportugues.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2169667840": {
+      "name": "Maverick",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2180620840": {
+      "name": "L' Eau Vive",
+      "website": "http://leauvivedeargentina.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2287655745": {
+      "name": "Pinocha Pizza & Caf\u00e9",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2299226649": {
+      "name": "Juancito",
+      "website": "https://pizzeriajuancito.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2473602874": {
+      "name": "Bob Milanga Milaneser\u00eda",
+      "website": "https://bobmilanga.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2503486105": {
+      "name": "Almac\u00e9n Museo La Protegida",
+      "website": "https://www.laprotegida.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2503486115": {
+      "name": "La Lechuza de Campo",
+      "website": "https://www.lalechuzanavarro.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2525459195": {
+      "name": "El Tokyo",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2555062216": {
+      "name": "La Friulana",
+      "website": "https://www.facebook.com/lafriulana.enuribe",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2575915710": {
+      "name": "Restaurante de Campo La Fernanda",
+      "website": "http://www.lafernanda.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2591017798": {
+      "name": "Blossom Mart\u00ednez",
+      "website": "https://blossom.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2606746560": {
+      "name": "Lo de Susana Restaurant",
+      "website": "http://www.lodesusana.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2616627114": {
+      "name": "Cornelio",
+      "website": "http://www.corneliorestaurante.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2619304337": {
+      "name": "El Mitre Bar Hist\u00f3rico",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2627729599": {
+      "name": "La Arcad\u00eda",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2637697843": {
+      "name": "Restaurante Italpast",
+      "website": "https://italpastdeli.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2662160521": {
+      "name": "Dulcinea",
+      "website": "https://www.facebook.com/DulcineaSaboresDeAntes",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2702058089": {
+      "name": "Parrilla El Mirasol",
+      "website": "https://www.elmirasol.com.ar",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n2712068128": {
+      "name": "Confiter\u00eda \"La Paloma\" (Sal\u00f3n de eventos Ranelagh)",
+      "website": "https://confiterialapaloma.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2712068718": {
+      "name": "Confiter\u00eda \"La Paloma\" (Sal\u00f3n de eventos)",
+      "website": "https://confiterialapaloma.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2712071464": {
+      "name": "Confiter\u00eda \"La Paloma\" (Sal\u00f3n Multiespacio)",
+      "website": "https://confiterialapaloma.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n2746710003": {
+      "name": "\u00c9poca de Quesos",
+      "website": "https://www.epocadequesos.com/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n3139417347": {
+      "name": "La Escuadra",
+      "website": "https://carta.menu/restaurants/suipacha/la-escuadra",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3178778766": {
+      "name": "Resto Walkiria",
+      "website": "http://www.walkiriaresto.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3200870840": {
+      "name": "Don Julio",
+      "website": "http://www.donjulionavarro.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3257579096": {
+      "name": "Restaurante Carlitos",
+      "website": "https://www.lodecarlitos.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3442028066": {
+      "name": "Restaurante El Almac\u00e9n",
+      "website": "http://www.elalmacenresto.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3462490139": {
+      "name": "Siete Mares",
+      "website": "https://7maresgourmet.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3479600438": {
+      "name": "Almac\u00e9n de Pizzas",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n3611072070": {
+      "name": "Vinsanto",
+      "website": "http://vinsanto.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3769378963": {
+      "name": "Koval",
+      "website": "http://www.kovalheladeriaycafe.com",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3957604256": {
+      "name": "Domenica Pizza & Cafe",
+      "website": "http://domenicapizzacafe.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n3967336572": {
+      "name": "La Casona de Che Pap\u00e1",
+      "website": "https://www.chepapa.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4187507614": {
+      "name": "Flowers Drive",
+      "website": "https://www.tante.com.ar/flowers-drive/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4247756716": {
+      "name": "Buenos Aires Sushi",
+      "website": "https://www.buenosairesushi.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4282573598": {
+      "name": "Woksan",
+      "website": "http://www.Woksan.com",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4285014233": {
+      "name": "Ristretto",
+      "website": "https://www.instagram.com/ristrettoramos",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4316451528": {
+      "name": "Su casa",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4329571276": {
+      "name": "La Farola Express",
+      "website": "https://www.lafarolaexpress.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4329689802": {
+      "name": "Antares",
+      "website": "http://www.cervezaantares.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4329689810": {
+      "name": "Kansas Grill & Bar",
+      "website": "http://kansasgrill.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4329689812": {
+      "name": "La Parolaccia Trattoria - San Isidro",
+      "website": "https://www.laparolaccia.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4329689813": {
+      "name": "Agave",
+      "website": "http://www.lupitamexicanbar.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4329689838": {
+      "name": "O' Hashi Bar",
+      "website": "https://www.sushiohashi.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4329689844": {
+      "name": "Tat\u00fa Empanadas",
+      "website": "http://www.empanadastatu.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4341913560": {
+      "name": "Kentucky",
+      "website": "https://www.pizzeriaskentucky.com/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4354102753": {
+      "name": "Pizzer\u00eda Don Esteban",
+      "website": "http://donestebanpizzeria.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4357803972": {
+      "name": "Il Bersagliere",
+      "website": "https://ilbersagliere.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4377307249": {
+      "name": "Complejo Puesta de Sol",
+      "website": "https://www.facebook.com/complejopuestadesol",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4383886896": {
+      "name": "Lo de Carlitos",
+      "website": "https://www.lodecarlitos.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4394305643": {
+      "name": "24 th Street Burger",
+      "website": "http://www.esperanzaascurra.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4407582015": {
+      "name": "Forest Dan",
+      "website": "http://www.forestdan.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4416907048": {
+      "name": "Bunker la 12",
+      "website": "https://www.instagram.com/bunker_la_12/?hl=es",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4482978176": {
+      "name": "El Nido Bistr\u00f3",
+      "website": "https://elnidobistro.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4590275747": {
+      "name": "Deriva",
+      "website": "https://www.derivaresto.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4599071268": {
+      "name": "Cosdel",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4599090316": {
+      "name": "La Bit\u00e1cora",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4600329941": {
+      "name": "Dashi",
+      "website": "http://www.dashi.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4613199276": {
+      "name": "La Cantinita",
+      "website": "https://www.lacantinitarestaurante.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4614405801": {
+      "name": "El Nuevo Progreso",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4614546731": {
+      "name": "Aquiles",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4615190361": {
+      "name": "Que Ravioles",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4624472922": {
+      "name": "Muky",
+      "website": "https://www.muky.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4624472929": {
+      "name": "Mercado Central",
+      "website": "https://www.mercadocentralresto.com",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4630110127": {
+      "name": "Kizushi",
+      "website": "https://kizushi.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4630611745": {
+      "name": "La Farolita de Beccar",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4630850741": {
+      "name": "Mi Gusto",
+      "website": "https://www.migusto.com.ar",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4631389233": {
+      "name": "Fabric Sushi",
+      "website": "https://www.fabricsushi.com.ar",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4636508647": {
+      "name": "La Candelaria III",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4654655431": {
+      "name": "Vicente L\u00f3pez",
+      "website": "http://www.vicentelopezcafe.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4669587501": {
+      "name": "Que Guacho",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4672215183": {
+      "name": "Forno Rosso",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4677254953": {
+      "name": "A Gusto",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4684443167": {
+      "name": "Pancheria Coquito",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4696274822": {
+      "name": "Tamar",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4697888606": {
+      "name": "Los Charr\u00faas",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4709100091": {
+      "name": "El Viejo Bar",
+      "website": "https://www.instagram.com/el_viejo_bar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4710121480": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4770461575": {
+      "name": "La Nueva Esquina 7",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4777184352": {
+      "name": "Dulce Mar\u00eda",
+      "website": "https://dulcemariadeli.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4826249585": {
+      "name": "La Nona",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n4904558525": {
+      "name": "El Molino",
+      "website": "https://www.facebook.com/elmolinorestobar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4981265266": {
+      "name": "Travelfast",
+      "website": "http://travelfast.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n4995723418": {
+      "name": "Sabores de la China",
+      "website": "http://www.saboresdelachina.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119864769": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119864770": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119864771": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119864803": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119864817": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119864818": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119864819": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5119866229": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5268042121": {
+      "name": "Romario",
+      "website": "https://www.romario.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5272058822": {
+      "name": "Quba, caf\u00e9 de mar",
+      "website": "https://www.facebook.com/QubaCafeDeMar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5315579664": {
+      "name": "Angie's",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n5360244921": {
+      "name": "Cuatro Express",
+      "website": "http://www.cuatroexpress.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5404438922": {
+      "name": "Futomaki Sushi & Wok",
+      "website": "https://www.futomaki.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5405307702": {
+      "name": "Do\u00f1a Dominga",
+      "website": "https://www.facebook.com/do\u00f1adominga",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5635635612": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5635635613": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5768538677": {
+      "name": "La Picaza",
+      "website": "http://www.lapicazaweb.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5796406868": {
+      "name": "La Posta de Arequito",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n5796407256": {
+      "name": "Almac\u00e9n de Ramos Generales",
+      "website": "https://www.ramosgeneralesareco.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n5812721730": {
+      "name": "Almac\u00e9n de Pizzas",
+      "website": "https://almacendepizzas.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5813518571": {
+      "name": "Pizza Vegana",
+      "website": "https://www.pizzavegana.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n5839186585": {
+      "name": "Club de la milanesa",
+      "website": "https://www.elclubdelamilanesa.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n6050269285": {
+      "name": "Mattinata",
+      "website": "",
+      "menu": "https://queresto.com/Menumattinata",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n6066214885": {
+      "name": "3 Dragones",
+      "website": "http://www.3dragones.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n6238758185": {
+      "name": "Costa Sof\u00eda",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n6275306577": {
+      "name": "Kansas",
+      "website": "http://kansasgrill.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n6341403241": {
+      "name": "Las Argibay",
+      "website": "http://instagram.com/lasargibayvillalia",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n6781680306": {
+      "name": "Quinta El Omb\u00fa",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n7004110409": {
+      "name": "La Guitarrita",
+      "website": "https://www.laguitarrita.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n7044816623": {
+      "name": "El Limbo - Posada",
+      "website": "https://ellimboposada.wixsite.com/ellimboposada#",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n7111357786": {
+      "name": "Orno",
+      "website": "https://www.ornopizzeria.com/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n8258060847": {
+      "name": "La Celestinaw",
+      "website": "https://lacelestina.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n8442036339": {
+      "name": "Ti Amo",
+      "website": "https://tiamopizzeria.meitre.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n8810381342": {
+      "name": "Arana Pizza",
+      "website": "https://linktr.ee/aranapizza",
+      "menu": "https://drive.google.com/file/d/1nUtO-qQHDlx2XcsWo_ecXqRFtkTfZ6mc/view",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n8810381355": {
+      "name": "Alfi",
+      "website": "https://alfipizzas.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n8851484731": {
+      "name": "Suculenta",
+      "website": "https://suculenta.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n8961282719": {
+      "name": "Mangiamo",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n9015555550": {
+      "name": "La Cautiva",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n9049548561": {
+      "name": "Mot\u00edn",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n9101828335": {
+      "name": "Wagon Diner",
+      "website": "https://www.wagon-diner.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9184164939": {
+      "name": "La Esquina de Franco",
+      "website": "https://www.facebook.com/Pizzeria-La-Esquina-de-Franco-382734201878141/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9222047014": {
+      "name": "Sattva",
+      "website": "https://www.sattva.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9254553004": {
+      "name": "La Lobe\u00f1a",
+      "website": "https://es-la.facebook.com/Lobos.La.Lobena/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9294802697": {
+      "name": "Hipolito's",
+      "website": "https://hipolitosburgers.ola.click/",
+      "menu": "https://hipolitosburgers.ola.click/products",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9485062258": {
+      "name": "Extra brut",
+      "website": "https://instagram.com/restaurant_extra_brut",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9485081689": {
+      "name": "Alpenhaus - Bier und Gasthaus",
+      "website": "https://alpenhaus.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9510982172": {
+      "name": "Nuve",
+      "website": "https://instagram.com/nuvecitybell",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9532458631": {
+      "name": "El Olivo",
+      "website": "https://linktr.ee/elolivocomidas",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9583731302": {
+      "name": "Algo Nuevo Restor\u00e1n",
+      "website": "https://www.algonuevorestoran.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9847124427": {
+      "name": "La Birra Bar Mart\u00ednez",
+      "website": "https://www.labirrabarmartinez.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9877704814": {
+      "name": "Tea Connection Paunero",
+      "website": "https://www.teaconnection.com.ar/pages/carta",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9900144317": {
+      "name": "Ley Primera - Pilar",
+      "website": "https://www.leyprimera.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9910020044": {
+      "name": "Bocacalle",
+      "website": "http://www.bocacalle.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9934840318": {
+      "name": "Panamericana",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n9943114938": {
+      "name": "El Bodeg\u00f3n de los Inmigrantes",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n9943114941": {
+      "name": "Parrilla Humo",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n9959931608": {
+      "name": "Pizza Nautica",
+      "website": "https://www.pizzanautica.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9963981351": {
+      "name": "SushiClub Vicente L\u00f3pez",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9971002999": {
+      "name": "Lo de Carlitos",
+      "website": "https://www.lodecarlitos.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9991394373": {
+      "name": "PANI Mart\u00ednez",
+      "website": "https://www.pani.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n9996081560": {
+      "name": "Outback Steakhouse",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n9996081566": {
+      "name": "Outback Steakhouse",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n10033830406": {
+      "name": "Round",
+      "website": "https://roundbrasas.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n10069111614": {
+      "name": "Kansas",
+      "website": "https://www.kansasgrillandbar.com.ar/",
+      "menu": "https://www.kansasgrillandbar.com.ar/menu/Menu_Kansas.pdf",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n10099342517": {
+      "name": "Lo de Facu",
+      "website": "https://www.lodefacu.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n10136449308": {
+      "name": "Canchera",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n10230934818": {
+      "name": "La Nueva Victoria",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n10553497291": {
+      "name": "Charlys Sushi Wok",
+      "website": "https://www.instagram.com/charlys_sushi.wok_/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n10580375642": {
+      "name": "El Nuevo Mundo de la Pizza",
+      "website": "https://www.elmundopizza.com",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n10672241589": {
+      "name": "El Club de la Milanesa",
+      "website": "https://www.elclubdelamilanesa.com/sucursal-sanmartin.html",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n10698724644": {
+      "name": "Bocata",
+      "website": "https://bocatasandwich.negocio.site/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n10718288115": {
+      "name": "Miara",
+      "website": "https://skall-cafe-bar.negocio.site/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11014605388": {
+      "name": "SushiClub City Bell (Deli & Take)",
+      "website": "https://www.sushiclub.com.ar/shop_init.php",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11051871142": {
+      "name": "Bushido",
+      "website": "",
+      "menu": "https://bushidosushi.ar/menu/phone/",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11051880220": {
+      "name": "Dixie Diner",
+      "website": "http://www.dixie.com.ar/",
+      "menu": "http://www.dixie.com.ar/menu.html",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11121103399": {
+      "name": "Delva",
+      "website": "https://pizzeriadelva.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11206409586": {
+      "name": "Comit\u00e9 Wine & Food",
+      "website": "https://comitewine.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11218802077": {
+      "name": "Boretto",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11339297535": {
+      "name": "Casa Camboa",
+      "website": "https://whatsform.com/-9RDpc",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11364713569": {
+      "name": "Lo de Carlitos",
+      "website": "https://lodecarlitos.com",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11619939195": {
+      "name": "Grand Hotel Santa Teresita",
+      "website": "http://www.ghsantateresita.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11665201355": {
+      "name": "Alo's Bistro",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11707309334": {
+      "name": "Mel\u00e9 Fuegos",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11739884110": {
+      "name": "La Rica Cocina Taller",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11740042401": {
+      "name": "El Mangrullo Plomer",
+      "website": "https://www.instagram.com/el_mangrullo_parrilla_plomer/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11794021031": {
+      "name": "La Tranquera",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11794169104": {
+      "name": "Restaurante Argentino '' La Tacuara ''",
+      "website": "https://www.instagram.com/la_tacuara.lozano",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n11917176231": {
+      "name": "Manolo - Alem",
+      "website": "http://churrosmanolo.com/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n11998041722": {
+      "name": "Alcira Resto & Caf\u00e9",
+      "website": "https://www.instagram.com/alcira_mdp",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n12119232701": {
+      "name": "APOLONIA PIZZA Y PASTA",
+      "website": "https://linktr.ee/apoloniapizzaypastas",
+      "menu": "http://go.waitry.net/order/8541/apolonia/3012E",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n12161358059": {
+      "name": "Fiamma Pizza napoletana",
+      "website": "https://www.instagram.com/fiamma.pizzas",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n12171135901": {
+      "name": "Le Pain Quotidien",
+      "website": "https://lepainquotidien.com",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n12179290701": {
+      "name": "CASA II",
+      "website": "https://linktr.ee/casa2olivos",
+      "menu": "https://ugc.production.linktr.ee/5f1b5fa7-50aa-4936-8ace-430dae5e1e9f_CASA-II--Men-.pdf",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n12400350060": {
+      "name": "Ni\u00f1o Lobo",
+      "website": "https://instagram.com/niniolobo",
+      "menu": "https://drive.google.com/file/d/13CmXKhquBlrqLbx1CkpS-jJfhVlZ177T/view",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n12468078634": {
+      "name": "Casa F\u00f8le",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n12845369088": {
+      "name": "Sushi Pop",
+      "website": "https://sushipop.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n13073169691": {
+      "name": "Sedai Sushi",
+      "website": "https://sedai.com.ar",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n13174387353": {
+      "name": "La Catalina",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n13190338540": {
+      "name": "Leonfonte",
+      "website": "https://www.hilton.com/en/hotels/buepihh-hilton-pilar/dining/leonforte/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n13480956016": {
+      "name": "Casa Nuez",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n13524150508": {
+      "name": "Urquiza",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n13568332901": {
+      "name": "Rock&Feller's",
+      "website": "https://rockandfellers.com.ar",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n13643850558": {
+      "name": "Sushi Town",
+      "website": "https://sushitown.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n13809842246": {
+      "name": "Gattino",
+      "website": "https://gattinomenu.ola.click/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n13815152760": {
+      "name": "Le\u00f1a - Cocina a las brasas",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14025329520": {
+      "name": "Amada Cocina de Autor",
+      "website": "https://www.amadacocinadeautor.com.ar/",
+      "menu": "https://www.amadacocinadeautor.com.ar/MenuPrecios.pdf",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14062981859": {
+      "name": "\"Lo de Co\" Boliche",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14063009909": {
+      "name": "1730 Bar",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14088884464": {
+      "name": "Skala",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14095922493": {
+      "name": "Chop Chop",
+      "website": "https://www.instagram.com/chopchop_punta",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n14099946412": {
+      "name": "Patio Gaucho",
+      "website": "https://www.facebook.com/patiogaucho",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n14099946417": {
+      "name": "The Festival Rest\u00f3",
+      "website": "https://www.facebook.com/TheFestivalResto",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n14119538005": {
+      "name": "Cerdo Rojo",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14121028133": {
+      "name": "Almac\u00e9n de Campo \"El Batar\u00e1\"",
+      "website": "https://www.facebook.com/ElBatara/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14121092600": {
+      "name": "Zapiola Bodeg\u00f3n Areco",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14121110739": {
+      "name": "La Herradura | Parrilla de Campo",
+      "website": "https://laherraduradeareco.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14169842594": {
+      "name": "La Casona",
+      "website": "https://linktr.ee/lacasonarestaurante",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n14181419759": {
+      "name": "El Nuevo C\u00f3ndor",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14197329298": {
+      "name": "El Pasillo del Suru",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14203660628": {
+      "name": "Cachavacha",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14320163401": {
+      "name": "Crisana Plant Based",
+      "website": "http://crisana.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n14362331601": {
+      "name": "Campo Brandsen",
+      "website": "https://www.campo-brandsen.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "n14377499632": {
+      "name": "El Candado",
+      "website": "https://www.elcandado.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "n14393503041": {
+      "name": "La Posta Chacabuco",
+      "website": "https://www.instagram.com/lapostachacabuco/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w185899130": {
+      "name": "Blossom",
+      "website": "https://blossomresto.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w195762507": {
+      "name": "Rosendo, asador de campo",
+      "website": "http://www.rosendovillars.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w254846384": {
+      "name": "La Colmena",
+      "website": "http://www.lacolmenabar.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w256403314": {
+      "name": "Restaurante Kurt y Horacio",
+      "website": "http://www.kurtyhoracio.com",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w307602548": {
+      "name": "ByB Campo",
+      "website": "https://byb-campo.negocio.site",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w307602556": {
+      "name": "Don Quico",
+      "website": "https://www.facebook.com/restaurantedonquico/?locale=es_LA",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w330856891": {
+      "name": "Blue Beach",
+      "website": "https://www.bluebeach.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w435019116": {
+      "name": "P.F. Chang's",
+      "website": "https://www.pfchangs.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w460765799": {
+      "name": "El Duero Bodega",
+      "website": "https://www.instagram.com/elduerobodega",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w462817707": {
+      "name": "El \u00d1and\u00fa",
+      "website": "https://www.elnandu.com.ar/menu-qr/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w462817711": {
+      "name": "Aclara en el R\u00edo",
+      "website": "https://www.aclaraenelrio.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w463766983": {
+      "name": "Lo de Carlitos",
+      "website": "https://www.lodecarlitos.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w463778320": {
+      "name": "Palo Verde",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w463876476": {
+      "name": "Amel\u00ed",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w463876478": {
+      "name": "Rosa Negra",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w463876479": {
+      "name": "El Picaflor",
+      "website": "https://www.elpicaflor.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w464000314": {
+      "name": "Caf\u00e9 Bar Don Mart\u00edn",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w465563164": {
+      "name": "La Cantina de mi T\u00edo",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w466443955": {
+      "name": "El Prado de Florida",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w466453087": {
+      "name": "El Club de la Milanesa",
+      "website": "https://www.elclubdelamilanesa.com",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w466967769": {
+      "name": "Pizza Mania",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w467028836": {
+      "name": "Roxette",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w467512227": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w468027294": {
+      "name": "La Buena Vida",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w468032757": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w468204206": {
+      "name": "Club Milanesa",
+      "website": "https://www.elclubdelamilanesa.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w468786812": {
+      "name": "Meet",
+      "website": "https://www.instagram.com/meetburgertl/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w469326265": {
+      "name": "La Forchetta",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w470843302": {
+      "name": "Biblos Olivos",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w471123466": {
+      "name": "La Farola de Olivos",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w471575146": {
+      "name": "La 5a Avenida",
+      "website": "http://www.la5avenida.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w471851635": {
+      "name": "Hormiga Negra",
+      "website": "https://hormiganegra.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w471885370": {
+      "name": "La Farola de Mart\u00ednez",
+      "website": "http://www.lafarola.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w473066530": {
+      "name": "Lo de Pepe Club",
+      "website": "https://lodepepe.club/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w473369910": {
+      "name": "Costumbres Argentinas",
+      "website": "http://www.costumbres-ar.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w473433040": {
+      "name": "Ayerza",
+      "website": "",
+      "menu": "http://cambrer.com.ar/app/ayerza",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w473633239": {
+      "name": "Andy's",
+      "website": "https://andysbakeshop.com/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w473856109": {
+      "name": "La Cave \u00e0 Vin",
+      "website": "https://www.bestwine.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w474412895": {
+      "name": "Mar\u00eda Luj\u00e1n",
+      "website": "https://www.marialujan.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w474418922": {
+      "name": "Parrilla T\u00eda Lita",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w474447068": {
+      "name": "La Bicicleta",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w474917550": {
+      "name": "Chuly",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w475116870": {
+      "name": "Chino Central",
+      "website": "http://www.chino-central.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w475139350": {
+      "name": "No'C",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w475154604": {
+      "name": "Lo de Bissio",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w475388280": {
+      "name": "San Cayetano",
+      "website": "http://www.mmmuzza.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w476373361": {
+      "name": "La Cocina de Daksha",
+      "website": "https://www.dakshacocina.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w476381588": {
+      "name": "Tiempo Libre",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w476716556": {
+      "name": "Vivanco",
+      "website": "https://www.vivanco.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w477529922": {
+      "name": "Pepper",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w477553628": {
+      "name": "Domenica Pizza & Caf\u00e9",
+      "website": "http://domenicapizzacafe.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w478913743": {
+      "name": "La Esquina",
+      "website": "https://parrillalaesquina.blogspot.com.ar/",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w526510403": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w526510409": {
+      "name": "SushiClub",
+      "website": "https://www.sushiclub.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w540447794": {
+      "name": "El Ladrillo",
+      "website": "http://www.elladrillo.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w540508611": {
+      "name": "Justo Brandsen",
+      "website": "http://www.justobrandzen.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w560575991": {
+      "name": "El N\u00e1utico - Espacio Gastron\u00f3mico",
+      "website": "http://www.elnauticogastronomico.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w575973745": {
+      "name": "Parrilla La Tanita",
+      "website": "https://es-la.facebook.com/latanitaparrilla",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w614349031": {
+      "name": "La Fragata",
+      "website": "https://www.facebook.com/pages/category/Pizza-Place/La-Fragata-Padua-Oficial-437573833070572/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w629516624": {
+      "name": "El San Mart\u00edn",
+      "website": "https://elsanmartin.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w631651147": {
+      "name": "Manolo",
+      "website": "http://churrosmanolo.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w672719325": {
+      "name": "Pertutti",
+      "website": "https://pertutti.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w681719714": {
+      "name": "Rodizio Campo",
+      "website": "https://rodiziocampo.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w683460923": {
+      "name": "Cerveza Hormiga Negra",
+      "website": "https://www.hormiganegra.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w777888477": {
+      "name": "El Mangrullo",
+      "website": "https://www.el-mangrullo.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w887009704": {
+      "name": "El Horno Oriental",
+      "website": "https://www.instagram.com/hornooriental/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1013583243": {
+      "name": "Boccarino fabrica de pastas",
+      "website": "https://www.facebook.com/PastasBoccarino/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1031290408": {
+      "name": "Otaku Sushi",
+      "website": "https://www.otakusushi.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1031461395": {
+      "name": "Mailo.ba",
+      "website": "https://www.mailo.meitre.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1145550879": {
+      "name": "La San Martin",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w1160292145": {
+      "name": "Almac\u00e9n Fronteras",
+      "website": "http://www.fronterasjofre.com.ar",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1160292149": {
+      "name": "Lo del Tata",
+      "website": "http://www.lodeltata.com",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1160292151": {
+      "name": "Antenor",
+      "website": "https://www.antenor.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1160292155": {
+      "name": "La Florinda",
+      "website": "http://www.laflorindadejofre.com",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1161830244": {
+      "name": "Al Horno Pizzas & Empanadas",
+      "website": "https://www.facebook.com/profile.php?id=100063591879567&locale2=es_LA",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1206223844": {
+      "name": "Samoa",
+      "website": "",
+      "menu": "https://menu.fu.do/samoavillaballester",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1206223847": {
+      "name": "Jol\u00e1",
+      "website": "https://jola-bar.business.site/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1206395727": {
+      "name": "Corner Bar Puertos",
+      "website": "https://www.instagram.com/corner_puertos",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1208874398": {
+      "name": "El Galpon",
+      "website": "https://www.dondecomequilmes.com/item/el-galpon-quilmes-delivery/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1208916487": {
+      "name": "La Horneria",
+      "website": "https://www.instagram.com/lahorneriaquilmes/",
+      "menu": "https://menu.maxirest.com/19668",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1208917105": {
+      "name": "Restaurante Comer Quilmes",
+      "website": "https://www.instagram.com/comerquilmes",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1213168434": {
+      "name": "Club Cervecer\u00eda Quilmes",
+      "website": "https://parquequilmes.meitre.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1239396539": {
+      "name": "All Canning",
+      "website": "https://allcanning.com/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1254168824": {
+      "name": "Kosuri Sushi",
+      "website": "https://kosurisushi.com.ar/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1275936090": {
+      "name": "700 Food & Drinks",
+      "website": "",
+      "menu": "https://www.restomenuqr.com.ar/setecientos/",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1287890934": {
+      "name": "Reveillon",
+      "website": "",
+      "menu": "https://pedir.tucan.la/menu/menucartadeliveryrvn",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    },
+    "w1463836465": {
+      "name": "Don Valent\u00edn",
+      "website": "",
+      "menu": "",
+      "card": "yes",
+      "checkedAt": "2026-12-28"
+    },
+    "w1527674392": {
+      "name": "Pampa Cocina",
+      "website": "https://www.instagram.com/pampacocina.sv/",
+      "menu": "",
+      "card": null,
+      "checkedAt": "2026-12-28"
+    }
+  }
+}
